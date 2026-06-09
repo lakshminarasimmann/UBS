@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.venv/
+venv/
+
+.streamlit/
+
+prototype_cases.db
+streamlit.out.log
+streamlit.err.log
+
+.DS_Store
+Thumbs.db
